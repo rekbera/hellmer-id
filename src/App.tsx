@@ -205,6 +205,8 @@ export default function App() {
         method: "POST",
         body: data,
       });
+      // GA4: formulir berhasil terkirim = lead
+      (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.("event", "generate_lead", { form_product: formProduct });
     } finally {
       setSubmitting(false);
       setSent(true);
