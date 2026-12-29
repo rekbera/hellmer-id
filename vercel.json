@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.hellmer.id" }],
+      "destination": "https://hellmer.id/$1",
+      "statusCode": 301
+    }
+  ]
+}
